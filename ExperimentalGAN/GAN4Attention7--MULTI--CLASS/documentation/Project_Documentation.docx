@@ -1,0 +1,44 @@
+# Project Documentation
+
+## Title Page
+**Title**: Documentation for Pix2Pix Model and Experimental Attention Residual U-Net GAN  
+**Date**: [Insert Date]  
+**Author**: [Insert Author Name]  
+
+## Introduction
+This documentation provides an overview of the Pix2Pix model and the Experimental Attention Residual U-Net GAN project. It outlines the objectives, methodologies, and results obtained from the implementation.
+
+## File Descriptions
+
+### `pix2pix_model.py`
+- **Overview**: This file contains the implementation of the Pix2Pix model, including loss functions and model architecture.
+- **Key Functions**:
+  - **Loss Functions**:
+    - **Focal Loss**: Addresses class imbalance in multiclass segmentation.
+    - **Dice Loss**: Measures overlap between predicted and true masks.
+    - **Combined Loss**: A weighted sum of focal and dice loss.
+  - **Model Architecture**:
+    - **Generator**: U-Net architecture with residual connections and attention mechanisms.
+    - **Discriminator**: CNN for classifying images as real or fake.
+
+### `ExperimentalAttentionResidualUnetGAN.ipynb`
+- **Overview**: This Jupyter notebook handles data preprocessing, model training, and evaluation.
+- **Key Sections**:
+  - **Data Handling**: Loads and processes NIfTI files, splits datasets.
+  - **Model Training**: Defines and trains the GAN model.
+  - **Evaluation Metrics**: Calculates IoU, Dice coefficient, and other metrics.
+
+## Model Architecture
+- **Generator**: [Insert Diagram or Description]
+- **Discriminator**: [Insert Diagram or Description]
+
+## Results
+- **Evaluation Metrics**: [Insert Summary of Metrics]
+- **Visualizations**: [Insert Plots or Graphs]
+
+## Conclusion
+This section summarizes the findings and suggests potential future work.
+
+## Appendix
+- **Installation Instructions**: [Insert Instructions]
+- **Dependencies**: [Insert List of Dependencies]
